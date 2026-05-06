@@ -1,0 +1,33 @@
+Harshit Kumar Singh
+Patna, Bihar
++91-9262636199 | harshitkumarsingh17nov@gmail.com | LinkedIn | GitHub | LeetCode
+Education
+Galgotias University
+B.Tech in Computer Science Engineering
+Senior Secondary (Class XII)
+Secondary (Class X)
+Technical Skills
+2023– 2027
+CGPA: 7.6
+80%
+82%
+Languages: Java, SQL
+Core Concepts: Data Structures and Algorithms, Object-Oriented Programming
+Technologies: Spring Boot, MySQL
+Tools: Git, GitHub
+Projects
+AI Resume Screening System
+NLP, Python, Machine Learning
+• Developed an AI-based resume screening system using Natural Language Processing (NLP) to automate candidate
+shortlisting.
+• Implemented text preprocessing and keyword extraction to analyze resumes efficiently.
+• Designed a scoring mechanism to match resumes with job descriptions.
+• Reduced manual screening effort by automating candidate ranking.
+Internship
+EduSkills Cohort
+• Completed industry-aligned training program focused on emerging technologies.
+• Gained hands-on exposure to practical tools and real-world problem-solving.
+• Successfully earned certification upon completion of the cohort.
+Achievements
+• Participated in Hack The Box Global Hackathon and earned participation certificate.
+• Actively solving Data Structures and Algorithms problems on LeetCode
